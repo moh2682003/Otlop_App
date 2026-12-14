@@ -55,7 +55,7 @@ otlop_app/
 2. Clone the repository:
 
 ```
-git clone https://github.com/USERNAME/otlop_app.git
+git clone https://github.com/moh2682003/Otlop_App.git
 cd otlop_app
 ```
 
